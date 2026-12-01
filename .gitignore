@@ -1,0 +1,17 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+# Secrets and local runtime configuration
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+coverage.xml
+
+# Runtime artifacts
+reports/
+*.log
